@@ -1,12 +1,14 @@
 export default class UserDto {
-    email;
-    id;
-    isActivated;
+  id;
+  name;
+  email;
+  isActivated;
 
-    constructor(model) {
-        this.email = model.email;
-        this.id = model._id;
-        this.isActivated = model.isActivated;
-    }
+  constructor(model) {
+    this.id = model.id;
+    this.name = model.name;
+    this.email = model.email;
+    this.isActivated = model.isActivated;
+  }
 }
 
